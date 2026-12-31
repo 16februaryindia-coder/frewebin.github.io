@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b35">
+  <meta name="description" content="FREWEB IN - Your digital partner for websites, marketing, creative services and business support.">
+  <title>FREWEB IN | Your Digital Partner</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f5f8fc;
+      color: #14243a;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #071b35;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #36d6a3;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #36d6a3;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #071b35, #103d64);
+      color: white;
+      text-align: center;
+      padding: 100px 7%;
+    }
+
+    .hero .tag {
+      color: #36d6a3;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      margin: 15px 0;
+      line-height: 1.15;
+    }
+
+    .hero h1 span {
+      color: #36d6a3;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: #d5e3f1;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #36d6a3;
+      color: #071b35;
+      padding: 14px 27px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: white;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 70px 7%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-size: 32px;
+      color: #071b35;
+    }
+
+    .section-heading p {
+      color: #68788b;
+      margin-top: 8px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 27px;
+      border-radius: 12px;
+      border: 1px solid #e3eaf1;
+      transition: 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: #36d6a3;
+      box-shadow: 0 8px 25px rgba(7, 27, 53, 0.08);
+    }
+
+    .service-icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .service-card h3 {
+      color: #103d64;
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .service-card p {
+      color: #68788b;
+      font-size: 14px;
+    }
+
+    .about {
+      background: #eaf2f8;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: 15px auto;
+      color: #53657a;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .why-item {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .cta {
+      background: #071b35;
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #cbd9e7;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      background: #041326;
+      color: #cbd9e7;
+      padding: 30px 7%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #36d6a3;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .hero {
+        padding: 75px 6%;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">FREWEB<span> IN</span></div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="tag">WELCOME TO FREWEB IN</div>
+
+      <h1>Your Digital Partner for <span>Smarter Growth.</span></h1>
+
+      <p>
+        From websites and digital marketing to creative work and
+        business support, Freweb brings multiple digital services
+        together in one place.
+      </p>
+
+      <a class="btn"
+         href="https://16februaryindia-coder.github.io/frewebin/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Visit Freweb →
+      </a>
+    </section>
+
+    <section id="services">
+      <div class="section-heading">
+        <h2>What We Offer</h2>
+        <p>Explore the services available through Freweb.</p>
+      </div>
+
+      <div class="services">
+
+        <div class="service-card">
+          <div class="service-icon">🌐</div>
+          <h3>Website & Design</h3>
+          <p>Website design, website development, landing pages and logo design.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📈</div>
+          <h3>Digital Marketing</h3>
+          <p>Search engine optimisation, online marketing and business promotion.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>Creative Studio</h3>
+          <p>Image editing, video editing, 2D animation and visual effects.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📄</div>
+          <h3>Documents & Office</h3>
+          <p>PDF editing, resume creation, presentations, Excel and data entry.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🏢</div>
+          <h3>Business Support</h3>
+          <p>Invoices, quotations, business documents and administrative assistance.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🧾</div>
+          <h3>Government Service Assistance</h3>
+          <p>Assistance with PAN, GST, Udyam and FSSAI-related processes, subject to eligibility.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Technology Services</h3>
+          <p>Software development, programming and technical solutions.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🌍</div>
+          <h3>Other Digital Services</h3>
+          <p>Translation, content support and other creative and digital assistance.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-heading">
+        <h2>About Freweb</h2>
+      </div>
+
+      <p>
+        FREWEB IN is a digital services platform designed to connect
+        customers with solutions for their digital, creative and
+        business requirements.
+      </p>
+
+      <p>
+        Our goal is to make accessing different digital services
+        simpler through one platform.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2>Why Choose Freweb?</h2>
+        <p>A simpler way to access digital services.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-item">✓ Multiple Service Categories</div>
+        <div class="why-item">✓ Simple Service Access</div>
+        <div class="why-item">✓ Customer-Focused Approach</div>
+        <div class="why-item">✓ Digital Solutions in One Place</div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <h2>Ready to Explore Freweb?</h2>
+      <p>Visit our platform and explore the services we offer.</p>
+
+      <a class="btn"
+         href="https://16februaryindia-coder.github.io/frewebin/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Visit Freweb →
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="logo">FREWEB<span> IN</span></div>
+
+    <p>Connecting you with digital solutions.</p>
+
+    <p style="margin-top:15px;">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </p>
+
+    <p style="margin-top:20px;">
+      © 2026 FREWEB IN. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
